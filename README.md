@@ -23,7 +23,7 @@ This project implements:
 
 ## Setup (Local)
 ```bash
-git clone https://github.com/faythashiedu/iprescribe-frontend
-cd iprescribe-frontend
+git clone https://github.com/faythashiedu/IPrescribe-Dashboard.git
+cd iprescribe-dashboard
 npm install
 npm run dev
